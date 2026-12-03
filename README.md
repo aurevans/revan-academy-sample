@@ -47,4 +47,4 @@ Expected JSON payload:
 
 ## Licence
 
-Sample / demonstration use. Copy and layout may be reused by Aurevans.
+© 2026 Aurevans. Sample landing page for demonstration only. Revan Academy is a fictional centre. All rights reserved.
